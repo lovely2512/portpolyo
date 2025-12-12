@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom right, #f4d4e1, #ffffff);
+            color: #333;
+            text-align: center;
+        }
+
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 0;
+            background-color: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header a {
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: 600;
+            color: #5a3e5a;
+            transition: 0.3s;
+        }
+
+        .header a:hover {
+            color: #ff99b4;
+        }
+
+        .projects-container {
+            padding: 60px 20px;
+        }
+
+        .projects-container h2 {
+            font-size: 2em;
+            color: #5a3e5a;
+            margin-bottom: 30px;
+        }
+
+        .projects-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project-card {
+            width: 250px;
+            background: rgba(255,255,255,0.9);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .project-card h3 {
+            color: #5a3e5a;
+            margin-bottom: 15px;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: #5a3e5a;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .project-card a:hover {
+            background: #ff99b4;
+        }
+
+        .back-button {
+            margin-top: 40px;
+            padding: 12px 30px;
+            background: #5a3e5a;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .back-button:hover {
+            background: #ff99b4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="achievements.html">My Achievements</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="projects.html">My Projects</a>
+        <a href="resume.html">My Resume</a>
+        <a href="contacts.html">Contacts</a>
+    </div>
+
+    <div class="projects-container">
+        <h2>My Projects</h2>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>My Resume</h3>
+                <a href="https://lovely2512.github.io/myresume/" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>My Calendar</h3>
+                <a href="https://lovely2512.github.io/mycalendar/" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>My Enrollment</h3>
+                <a href="https://lovely2512.github.io/myenrollment/" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Multiplication Table</h3>
+                <a href="https://lovely2512.github.io/mymultiplicationtable/" target="_blank">View Project</a>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-button">Back to Home</a>
+    </div>
+
+</body>
+</html>
